@@ -1,0 +1,33 @@
+@charset "utf-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+img {
+  border: 0;
+  vertical-align: middle;
+}
+
+.wrap {
+  overflow: hidden;
+}
+.item {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.item-img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.item-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

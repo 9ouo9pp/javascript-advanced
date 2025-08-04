@@ -1,0 +1,38 @@
+@charset "utf-8";
+
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+.carousel-wrap {
+ position: relative;
+ width: 100%;
+ display: flex;
+ background-color: #000;
+ overflow-x: hidden;
+}
+.carousel {
+ position: relative;
+ display: flex;
+ animation: infinite-carousel 15s linear infinite;
+}
+.carousel > div {
+ position: relative;
+ padding: 8px 32px;
+ font-size: 20px;
+ color: #fff;
+ white-space: nowrap;
+}
+.carousel-wrap:hover .carousel {
+ animation-play-state: paused;
+}
+
+@keyframes infinite-carousel {
+ 0% {
+  transform: translateX(0%);
+ }
+ 100% {
+  transform: translateX(-100%);
+ }
+}
